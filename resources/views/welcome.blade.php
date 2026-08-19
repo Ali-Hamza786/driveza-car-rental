@@ -229,7 +229,7 @@
 
 
                 @foreach ($featured_cars as $car)
-                    <x-car-card :id="$car->id" :name="$car['name']" :category="$carType::getLabel($car['car_type'])" :price="$car['price']"
+                    <x-car-card :id="$car->id" :name="$car['name']" :category="$carType::getLabel($car['car_type'])" :price="$car['rate']"
                         :image="$car['image']" :fuel="$fuelType::getLabel($car['fuel_type'])" :seats="$car['seats']" :transmission="$car['transmission']" />
                 @endforeach
 
